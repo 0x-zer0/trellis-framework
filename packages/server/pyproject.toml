@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "trellis-server"
+version = "0.1.0"
+description = "Offchain server for Trellis onchain game framework"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "web3>=7.0,<8",
+    "websockets>=13.0,<14",
+    "eth-abi>=5.0,<6",
+    "eth-account>=0.13,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]

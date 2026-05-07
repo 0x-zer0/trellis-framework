@@ -1,0 +1,16 @@
+# Foundry
+packages/contracts/out/
+packages/contracts/cache/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
